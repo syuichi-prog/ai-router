@@ -1,0 +1,19 @@
+{
+  "id": "chatgpt",
+  "name": "ChatGPT",
+  "url": "https://chatgpt.com/",
+  "capabilities": {
+    "vision": 5,
+    "long-context": 3,
+    "coding": 5,
+    "reasoning": 4,
+    "writing": 4,
+    "workspace": 1,
+    "general": 5
+  },
+  "promptTips": [
+    "結論を先に述べてから、詳細を説明してください",
+    "回答は見出しや箇条書きで構造化し、比較がある場合は表を使ってください",
+    "情報が古い・不確かな可能性がある場合は、その旨を明示してください"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "gemini",
+  "name": "Gemini",
+  "url": "https://gemini.google.com/app",
+  "capabilities": {
+    "vision": 4,
+    "long-context": 4,
+    "coding": 3,
+    "reasoning": 4,
+    "writing": 4,
+    "workspace": 5,
+    "general": 4
+  },
+  "promptTips": [
+    "最新の情報が必要な場合はGoogle検索を活用し、情報源も示してください",
+    "Google Workspaceに関する場合は、実際のメニュー名を使った具体的な操作手順を示してください",
+    "回答は要点から先に、簡潔に構造化してください"
+  ]
+}

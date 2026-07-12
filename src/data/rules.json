@@ -1,0 +1,27 @@
+[
+  {
+    "categoryId": "image-review",
+    "priority": 10,
+    "keywords": ["画像", "スクリーンショット", "スクショ", "UI", "デザイン", "見た目", "レイアウト", "figma", "screenshot"]
+  },
+  {
+    "categoryId": "long-doc-review",
+    "priority": 9,
+    "keywords": ["契約書", "契約", "規約", "長文", "文書", "論文", "議事録", "要約", "資料を読", "レビューして"]
+  },
+  {
+    "categoryId": "workspace",
+    "priority": 10,
+    "keywords": ["スプレッドシート", "gmail", "googleドキュメント", "googleカレンダー", "google workspace", "スライド", "gas", "フォーム", "ドライブ"]
+  },
+  {
+    "categoryId": "coding",
+    "priority": 8,
+    "keywords": ["コード", "プログラ", "実装", "バグ", "エラー", "関数", "リファクタ", "デバッグ", "typescript", "javascript", "python", "sql", "html", "css", "api"]
+  },
+  {
+    "categoryId": "writing",
+    "priority": 6,
+    "keywords": ["書いて", "文章", "ブログ", "記事", "作文", "キャッチコピー", "メールの文面", "挨拶文", "紹介文"]
+  }
+]

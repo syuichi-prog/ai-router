@@ -1,0 +1,19 @@
+{
+  "id": "claude",
+  "name": "Claude",
+  "url": "https://claude.ai/new",
+  "capabilities": {
+    "vision": 3,
+    "long-context": 5,
+    "coding": 4,
+    "reasoning": 5,
+    "writing": 5,
+    "workspace": 1,
+    "general": 4
+  },
+  "promptTips": [
+    "回答の前に、依頼の前提と論点を簡潔に整理してください",
+    "前提や情報が不足している場合は、推測せずに確認の質問をしてください",
+    "重要な判断を含む場合は、その理由と代替案も添えてください"
+  ]
+}
